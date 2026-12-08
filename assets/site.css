@@ -13,3 +13,4 @@
 .paper .authors{line-height:1.7}.authors strong{font-weight:700}.corresponding{font-size:.75em;line-height:0;vertical-align:super;margin-left:.05em}.page-heading>.publication-key{font-size:.875rem;margin-top:.8rem;color:var(--secondary)}
 .presentations{list-style:none;margin:0;padding:0}.presentations .talk{padding-block:1.5rem;border-bottom:1px solid var(--line);margin:0}.presentations .talk:first-child{padding-top:0}.presentations .talk:last-child{border:0;padding-bottom:0}.talk h3{font:1.25rem/1.45 var(--serif);color:var(--ink)}.talk-event{margin-top:.55rem;line-height:1.6}.talk-meta{margin-top:.45rem;font-size:.875rem;color:var(--muted);line-height:1.7}
 .manuscript-section .section-heading h2{margin-top:0}.manuscript h3{font:1.3rem/1.45 var(--serif);letter-spacing:-.01em}.manuscript .authors{line-height:1.7}
+.manuscript+.manuscript{margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
